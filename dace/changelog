@@ -1,4 +1,5 @@
-c :  comment
+
+ c :  comment
  * :  bug fixed
  + :  new feature/function
  x :  changed functionality
